@@ -1,0 +1,156 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #FDF5E6; 
+    color: #4A4A4A;
+}
+
+header {
+    background: #F0EFAA; 
+    color: #bb9826; 
+    padding: 40px 20px;
+    border-bottom: 5px solid #C0C0C0; 
+    text-align: center;
+}
+.titulo-header{
+float: left;
+
+
+}
+.logo-header {
+    width: 200px;           
+    height: 200px;          
+    border-radius: 50%;    
+    object-fit: cover;   
+    display: block;       
+    margin: 15px auto;     
+    float:left;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+nav {
+    background: #F5F5DC;
+    text-align: center;
+    padding: 15px;
+    border-bottom: 2px solid #D4AF37;
+}
+
+nav a {
+    color: #856404;
+    padding: 10px 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #D4AF37;
+    background: #FFF;
+    border-radius: 8px;
+}
+
+section {
+    padding: 50px 20px;
+    max-width: 1000px;
+    margin: 20px auto;
+    background: #FDF5E6;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+
+#quienes {
+    display: flex;
+}
+
+#quienes div {
+    flex: 1;
+    padding: 20px;
+}
+
+#quienes img {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    display: block;
+    margin: auto;
+}
+
+#quienes p {
+    font-size: 1.3rem; 
+}
+
+
+article {
+    display: flex;
+    margin-bottom: 60px;
+}
+
+article div {
+    flex: 1;
+    padding: 20px; 
+}
+
+article h2 {
+    color: #856404;
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+article h3 {
+    color: #D4AF37;
+    font-size: 1.5rem;
+    margin-top: 15px;
+}
+
+article img {
+    width: 320px;
+    height: 320px;
+    border: 8px solid #C0C0C0; 
+    border-radius: 15px; 
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    display: block;
+    margin: auto;
+}
+
+
+#registro {
+    background: #F5F5DC;
+    border: 2px solid #D4AF37;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+input[type="text"], select, textarea {
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #C0C0C0;
+    border-radius: 5px;
+}
+
+input[type="submit"] {
+    background: #D4AF37;
+    color: white;
+    padding: 15px;
+    border: none;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+footer {
+    background: #F4FC8D;
+    color: #948A13;
+    padding: 40px;
+    text-align: center;
+}
